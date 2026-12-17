@@ -4,11 +4,11 @@ import os
 from pathlib import Path
 
 ENTRY = """Velvet Vanilla-Coffee Dry Jar (no flame or simmering)
-Mix 120g uncooked long-grain rice, 40g coarse-ground dark-roast coffee, 1 vanilla pod (3g) split, chopped 5mm, 5g cocoa powder, 5g dried orange peel, finely cut, 6 crushed cloves, 1/2 tsp cinnamon.
+Mix 120g uncooked long-grain rice, 40g coarse dark-roast coffee, 1 vanilla pod (3g) split, seeds scraped in, pod chopped 5mm, 5g cocoa powder, 5g dried orange peel, 6 crushed cloves, 1/2 tsp cinnamon.
 1. Dry-toast rice on low 3 minutes until warm, not browned; cool 10 minutes.
-2. Stir all in a clean 350ml jar, seal, cure 48 hours, shaking twice daily.
+2. Stir all in a clean 350ml glass jar, seal, cure 48 hours, shaking twice daily.
 3. Open in the room, or put half in a muslin sachet. Shake every 2-3 days; lasts 4-6 weeks. Add 10g fresh coffee for a final week, then replace.
-Scent: orange-clove lifts creamy vanilla over roasted coffee and cocoa, like a quiet luxury cafe; rice softens each note so none dominates. Room only: never on skin, eaten, burned, or heated; keep from children and pets."""
+Scent: orange-clove lifts creamy vanilla over roasted coffee and cocoa, like a luxury cafe; rice slowly buffers each note so none dominates. Room only: never on skin, eaten, burned, or heated; keep from children and pets."""
 
 
 def main() -> None:
